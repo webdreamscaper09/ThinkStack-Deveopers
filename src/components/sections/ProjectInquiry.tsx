@@ -394,7 +394,7 @@ export function ProjectInquiry() {
 
         {/* Wizard Container Card */}
         <div className="mx-auto mt-14 max-w-4xl">
-          <div className="relative overflow-hidden rounded-3xl border border-brand-blue/35 bg-gradient-to-b from-[#E8F1FE]/95 via-[#FFFFFF]/95 to-[#FFFFFF]/98 p-6 sm:p-10 shadow-[0_25px_70px_-15px_rgba(30,58,138,0.14),0_0_40px_-10px_rgba(59,130,246,0.22)] backdrop-blur-2xl">
+          <div className="relative overflow-hidden rounded-3xl border border-brand-blue/35 bg-gradient-to-b from-[#E8F1FE]/95 via-[#FFFFFF]/95 to-[#FFFFFF]/98 p-4 sm:p-10 shadow-[0_25px_70px_-15px_rgba(30,58,138,0.14),0_0_40px_-10px_rgba(59,130,246,0.22)] backdrop-blur-2xl">
             {/* Top Illuminated Accent Line */}
             <div
               aria-hidden="true"
@@ -922,7 +922,7 @@ export function ProjectInquiry() {
 
                     {/* Pre-Submission Review Summary Panel */}
                     <div className="rounded-2xl border border-brand-cyan/30 bg-brand-navy/85 p-5">
-                      <div className="flex items-center justify-between border-b border-brand-white/10 pb-3 mb-4">
+                      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-brand-white/10 pb-3 mb-4">
                         <span className="inline-flex items-center gap-2 font-mono text-xs font-semibold uppercase tracking-wider text-brand-cyan">
                           <FileText className="h-4 w-4" />
                           Review Project Summary
@@ -986,18 +986,18 @@ export function ProjectInquiry() {
                 )}
 
                 {/* Wizard Navigation Footer (Previous / Next / Submit) */}
-                <div className="mt-9 pt-6 border-t border-brand-white/10 flex items-center justify-between gap-4">
+                <div className="mt-9 pt-6 border-t border-brand-white/10 flex flex-col-reverse sm:flex-row sm:items-center justify-between gap-3 sm:gap-4">
                   {currentStep > 1 ? (
                     <button
                       type="button"
                       onClick={handlePrevious}
-                      className="inline-flex items-center gap-2 rounded-full border border-brand-white/15 bg-brand-navy/80 px-5 py-3 text-xs sm:text-sm font-semibold text-brand-white hover:border-brand-cyan/40 hover:text-brand-cyan transition-colors cursor-pointer"
+                      className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full border border-brand-white/15 bg-brand-navy/80 px-5 py-3 text-xs sm:text-sm font-semibold text-brand-white hover:border-brand-cyan/40 hover:text-brand-cyan transition-colors cursor-pointer"
                     >
                       <ArrowLeft className="h-4 w-4" />
                       <span>Previous Step</span>
                     </button>
                   ) : (
-                    <div className="text-xs text-brand-slate">
+                    <div className="text-center sm:text-left text-xs text-brand-slate">
                       Step 1 of 5 • Interactive Project Configurator
                     </div>
                   )}
@@ -1006,7 +1006,7 @@ export function ProjectInquiry() {
                     <button
                       type="button"
                       onClick={handleNext}
-                      className="inline-flex items-center gap-2 rounded-full border border-brand-cyan/40 bg-gradient-to-r from-brand-blue to-brand-cyan px-7 py-3 text-xs sm:text-sm font-semibold text-white shadow-[0_0_25px_-5px_rgba(59,130,246,0.65)] hover:scale-[1.02] transition-all cursor-pointer"
+                      className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full border border-brand-cyan/40 bg-gradient-to-r from-brand-blue to-brand-cyan px-7 py-3 text-xs sm:text-sm font-semibold text-white shadow-[0_0_25px_-5px_rgba(59,130,246,0.65)] hover:scale-[1.02] transition-all cursor-pointer"
                     >
                       <span>Continue</span>
                       <ArrowRight className="h-4 w-4" />
@@ -1016,7 +1016,7 @@ export function ProjectInquiry() {
                       type="submit"
                       disabled={isSubmitting}
                       aria-busy={isSubmitting}
-                      className="inline-flex items-center gap-2 rounded-full border border-brand-cyan/45 bg-gradient-to-r from-brand-blue via-brand-blue to-brand-cyan px-7 py-3.5 text-xs sm:text-sm font-semibold text-white shadow-[0_0_30px_-5px_rgba(56,189,248,0.75)] hover:scale-[1.02] transition-all cursor-pointer disabled:cursor-not-allowed disabled:opacity-70 disabled:hover:scale-100"
+                      className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full border border-brand-cyan/45 bg-gradient-to-r from-brand-blue via-brand-blue to-brand-cyan px-7 py-3.5 text-xs sm:text-sm font-semibold text-white shadow-[0_0_30px_-5px_rgba(56,189,248,0.75)] hover:scale-[1.02] transition-all cursor-pointer disabled:cursor-not-allowed disabled:opacity-70 disabled:hover:scale-100"
                     >
                       <Sparkles className="h-4 w-4" />
                       <span>{isSubmitting ? "Sending…" : "Submit Project Enquiry"}</span>
@@ -1098,7 +1098,7 @@ export function ProjectInquiry() {
                     </button>
                   </div>
 
-                  <pre className="overflow-x-auto whitespace-pre-wrap font-mono text-xs leading-relaxed text-brand-white/90">
+                  <pre className="overflow-x-auto whitespace-pre-wrap break-words font-mono text-xs leading-relaxed text-brand-white/90">
                     {structuredMessage}
                   </pre>
                 </div>

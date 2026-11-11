@@ -388,7 +388,7 @@ function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps) {
         animate={{ opacity: 1, scale: 1, y: 0 }}
         exit={{ opacity: 0, scale: 0.96, y: 16 }}
         transition={{ duration: 0.22, ease: "easeOut" }}
-        className="relative z-10 w-full max-w-2xl overflow-hidden rounded-3xl border border-brand-cyan/40 bg-[#FFFFFF] p-6 sm:p-8 shadow-[0_25px_70px_-15px_rgba(30,58,138,0.14),0_0_40px_-10px_rgba(56,189,248,0.3)]"
+        className="relative z-10 max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-3xl border border-brand-cyan/40 bg-[#FFFFFF] p-5 sm:p-8 shadow-[0_25px_70px_-15px_rgba(30,58,138,0.14),0_0_40px_-10px_rgba(56,189,248,0.3)]"
       >
         {/* Header */}
         <div className="flex items-start justify-between gap-4 border-b border-brand-white/10 pb-5">

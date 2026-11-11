@@ -23,7 +23,7 @@ interface DeveloperPortraitProps {
 const SIZE_CLASSES: Record<"sm" | "md" | "lg", string> = {
   sm: "h-36 w-36 sm:h-40 sm:w-40",
   md: "h-44 w-44 sm:h-52 sm:w-52",
-  lg: "h-64 w-64 sm:h-72 sm:w-72",
+  lg: "h-56 w-56 sm:h-72 sm:w-72",
 };
 
 const IMAGE_SIZES: Record<"sm" | "md" | "lg", string> = {
@@ -124,7 +124,7 @@ export function DeveloperPortrait({
             animate={{ y: [0, -5, 0] }}
             transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut" }}
             className={cn(
-              "absolute -right-2 top-2 z-20 flex items-center gap-1.5 rounded-full border border-brand-cyan/40 bg-white/95 font-bold text-brand-white shadow-lg backdrop-blur-md",
+              "absolute right-0 sm:-right-2 top-2 z-20 flex items-center gap-1.5 whitespace-nowrap rounded-full border border-brand-cyan/40 bg-white/95 font-bold text-brand-white shadow-lg backdrop-blur-md",
               isSm ? "px-2.5 py-1 text-[10px]" : "px-3 py-1.5 text-[11px]"
             )}
           >
@@ -148,7 +148,7 @@ export function DeveloperPortrait({
               delay: 0.6,
             }}
             className={cn(
-              "absolute -left-3 bottom-2.5 z-20 flex items-center gap-1.5 rounded-full border border-brand-blue/35 bg-gradient-to-r from-brand-blue to-brand-cyan font-semibold text-white shadow-lg",
+              "absolute left-0 sm:-left-3 bottom-2.5 z-20 flex items-center gap-1.5 whitespace-nowrap rounded-full border border-brand-blue/35 bg-gradient-to-r from-brand-blue to-brand-cyan font-semibold text-white shadow-lg",
               isSm ? "px-2.5 py-1 text-[10px]" : "px-3.5 py-1.5 text-[11px]"
             )}
           >

@@ -435,20 +435,20 @@ function WorkCaseStudyModal({ project, onClose }: WorkCaseStudyModalProps) {
         animate={{ opacity: 1, scale: 1, y: 0 }}
         exit={{ opacity: 0, scale: 0.96, y: 16 }}
         transition={{ duration: 0.22 }}
-        className="relative z-10 w-full max-w-2xl overflow-hidden rounded-3xl border border-brand-cyan/40 bg-[#FFFFFF] p-6 sm:p-8 shadow-2xl"
+        className="relative z-10 max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-3xl border border-brand-cyan/40 bg-[#FFFFFF] p-5 sm:p-8 shadow-2xl"
       >
         <div className="flex items-start justify-between gap-4 border-b border-brand-white/10 pb-5">
-          <div className="flex items-center gap-3.5">
+          <div className="flex items-center gap-3.5 min-w-0">
             <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-brand-cyan/35 bg-brand-cyan/12 text-brand-cyan">
               <Icon className="h-6 w-6" />
             </div>
-            <div>
+            <div className="min-w-0">
               <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-brand-cyan">
                 {project.category} • {project.projectTypeLabel}
               </span>
               <h3
                 id="case-study-modal-title"
-                className="mt-1 font-heading text-2xl font-bold text-brand-white"
+                className="mt-1 font-heading text-xl sm:text-2xl font-bold text-brand-white"
               >
                 {project.title}
               </h3>
@@ -459,7 +459,7 @@ function WorkCaseStudyModal({ project, onClose }: WorkCaseStudyModalProps) {
             type="button"
             onClick={onClose}
             aria-label="Close case study"
-            className="inline-flex h-9 w-9 items-center justify-center rounded-xl border border-brand-white/10 bg-brand-navy/70 text-brand-slate hover:text-brand-white cursor-pointer"
+            className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-brand-white/10 bg-brand-navy/70 text-brand-slate hover:text-brand-white cursor-pointer"
           >
             <X className="h-4 w-4" />
           </button>

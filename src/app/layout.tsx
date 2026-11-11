@@ -89,7 +89,7 @@ export default function RootLayout({
         </div>
 
         {/* Main Application Content */}
-        <div className="relative z-10 flex min-h-screen flex-col">
+        <div className="relative z-10 flex min-h-screen flex-col overflow-x-clip">
           {children}
         </div>
       </body>

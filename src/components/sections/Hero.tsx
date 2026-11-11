@@ -122,7 +122,7 @@ export function Hero() {
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.08, ease: "easeOut" }}
-              className="font-heading text-4xl font-bold tracking-tight text-brand-white sm:text-5xl lg:text-[3.35rem] xl:text-6xl leading-[1.1]"
+              className="font-heading text-[2rem] font-bold tracking-tight text-brand-white sm:text-5xl lg:text-[3.35rem] xl:text-6xl leading-[1.1]"
             >
               We Engineer{" "}
               <span className="text-gradient-brand">Digital Solutions</span>{" "}
@@ -232,23 +232,23 @@ function SoftwareArchitectureVisual({
       />
 
       {/* Main Architectural Canvas Frame */}
-      <div className="relative overflow-hidden rounded-3xl border border-brand-blue/30 bg-gradient-to-b from-[#E8F1FE]/95 via-[#FFFFFF]/95 to-[#FFFFFF]/98 p-5 sm:p-7 shadow-[0_25px_70px_-15px_rgba(30,58,138,0.14),0_0_40px_-10px_rgba(59,130,246,0.22)] backdrop-blur-2xl">
+      <div className="relative overflow-hidden rounded-3xl border border-brand-blue/30 bg-gradient-to-b from-[#E8F1FE]/95 via-[#FFFFFF]/95 to-[#FFFFFF]/98 p-4 sm:p-7 shadow-[0_25px_70px_-15px_rgba(30,58,138,0.14),0_0_40px_-10px_rgba(59,130,246,0.22)] backdrop-blur-2xl">
         {/* Top Window / System Telemetry Bar */}
-        <div className="flex items-center justify-between border-b border-brand-white/[0.08] pb-4 mb-6">
-          <div className="flex items-center gap-2.5">
-            <div className="flex items-center gap-1.5">
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-brand-white/[0.08] pb-4 mb-6">
+          <div className="flex items-center gap-2 min-w-0">
+            <div className="flex items-center gap-1.5 shrink-0">
               <span className="h-2.5 w-2.5 rounded-full bg-brand-blue/80" />
               <span className="h-2.5 w-2.5 rounded-full bg-brand-cyan/80" />
               <span className="h-2.5 w-2.5 rounded-full bg-brand-white/25" />
             </div>
-            <div className="h-3.5 w-px bg-brand-white/10 mx-1" />
-            <div className="flex items-center gap-1.5 font-mono text-[11px] text-brand-slate">
-              <Terminal className="h-3.5 w-3.5 text-brand-cyan" />
-              <span>thinkstack://architecture-mesh</span>
+            <div className="h-3.5 w-px bg-brand-white/10 mx-1 shrink-0" />
+            <div className="flex items-center gap-1.5 font-mono text-[10px] sm:text-[11px] text-brand-slate min-w-0">
+              <Terminal className="h-3.5 w-3.5 text-brand-cyan shrink-0" />
+              <span className="truncate">thinkstack://architecture-mesh</span>
             </div>
           </div>
 
-          <div className="inline-flex items-center gap-1.5 rounded-full border border-brand-cyan/30 bg-brand-cyan/10 px-2.5 py-0.5 text-[10px] font-semibold tracking-wider uppercase text-brand-cyan">
+          <div className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-brand-cyan/30 bg-brand-cyan/10 px-2.5 py-0.5 text-[10px] font-semibold tracking-wider uppercase text-brand-cyan">
             <span className="h-1.5 w-1.5 rounded-full bg-brand-cyan animate-pulse" />
             Live Blueprint
           </div>
@@ -374,7 +374,7 @@ function SoftwareArchitectureVisual({
 
           {/* LAYER 2: Central ThinkStack Orchestration Hub */}
           <div className="relative z-20 my-4 sm:my-5 flex items-center justify-center">
-            <div className="relative flex items-center gap-3.5 rounded-2xl border border-brand-cyan/45 bg-gradient-to-r from-[#E8F1FE]/95 via-[#E8F1FE]/95 to-[#E8F1FE]/95 px-5 py-3 shadow-[0_0_35px_-5px_rgba(56,189,248,0.4)] backdrop-blur-xl">
+            <div className="relative flex w-full sm:w-auto max-w-full items-center gap-3 rounded-2xl border border-brand-cyan/45 bg-gradient-to-r from-[#E8F1FE]/95 via-[#E8F1FE]/95 to-[#E8F1FE]/95 px-4 sm:px-5 py-3 shadow-[0_0_35px_-5px_rgba(56,189,248,0.4)] backdrop-blur-xl">
               {/* Pulsing Core Icon */}
               <div className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-brand-cyan/50 bg-brand-blue/20 text-brand-cyan">
                 <Cpu className="h-5 w-5" />
@@ -384,8 +384,8 @@ function SoftwareArchitectureVisual({
                 </span>
               </div>
 
-              <div className="text-left">
-                <div className="flex items-center gap-2">
+              <div className="text-left min-w-0">
+                <div className="flex flex-wrap items-center gap-2">
                   <span className="font-heading text-xs sm:text-sm font-bold tracking-tight text-brand-white">
                     ThinkStack Core Engine
                   </span>

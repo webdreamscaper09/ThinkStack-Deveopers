@@ -13,7 +13,7 @@ function ReviewCard({ review }: { review: FiverrReview }) {
   const initial = review.clientName.charAt(0).toUpperCase();
 
   return (
-    <article className="group/card relative flex w-[300px] sm:w-[355px] shrink-0 flex-col justify-between rounded-2xl border border-brand-white/[0.09] bg-[#FFFFFF]/95 p-4 sm:p-5 shadow-[0_8px_24px_-12px_rgba(15,23,42,0.12)] backdrop-blur-xl transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-cyan/50 hover:shadow-[0_14px_30px_-12px_rgba(37,99,235,0.2)]">
+    <article className="group/card relative flex w-[265px] sm:w-[355px] shrink-0 flex-col justify-between rounded-2xl border border-brand-white/[0.09] bg-[#FFFFFF]/95 p-4 sm:p-5 shadow-[0_8px_24px_-12px_rgba(15,23,42,0.12)] backdrop-blur-xl transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-cyan/50 hover:shadow-[0_14px_30px_-12px_rgba(37,99,235,0.2)]">
       {/* Subtle Top Highlight */}
       <div
         aria-hidden="true"

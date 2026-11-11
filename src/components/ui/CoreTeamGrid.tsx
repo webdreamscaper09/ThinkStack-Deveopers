@@ -39,7 +39,7 @@ export function CoreTeamGrid() {
               delay: idx * 0.08,
               ease: "easeOut",
             }}
-            className="group relative flex flex-col sm:flex-row items-center gap-6 overflow-hidden rounded-2xl border border-brand-white/[0.09] bg-[#FFFFFF]/90 p-5 sm:p-6 shadow-[0_10px_32px_-16px_rgba(30,58,138,0.14)] backdrop-blur-xl transition-all duration-300 hover:border-brand-cyan/45 hover:bg-[#FFFFFF]"
+            className="group relative flex flex-col sm:flex-row items-center gap-5 sm:gap-6 overflow-hidden rounded-2xl border border-brand-white/[0.09] bg-[#FFFFFF]/90 p-4 sm:p-6 shadow-[0_10px_32px_-16px_rgba(30,58,138,0.14)] backdrop-blur-xl transition-all duration-300 hover:border-brand-cyan/45 hover:bg-[#FFFFFF]"
           >
             {/* Subtle Top Highlight */}
             <div
@@ -88,12 +88,12 @@ export function CoreTeamGrid() {
               </div>
 
               {/* Direct Fiverr Profile Link */}
-              <div className="mt-4">
+              <div className="mt-4 w-full sm:w-auto">
                 <a
                   href={member.fiverrUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full border border-brand-blue/30 bg-white px-4 py-2 text-xs font-semibold text-brand-white shadow-xs transition-all hover:border-brand-cyan hover:text-brand-blue hover:shadow-sm"
+                  className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-full border border-brand-blue/30 bg-white px-4 py-2 text-xs font-semibold text-brand-white shadow-xs transition-all hover:border-brand-cyan hover:text-brand-blue hover:shadow-sm"
                 >
                   <span>View Fiverr Profile</span>
                   <ExternalLink className="h-3.5 w-3.5 text-brand-cyan" />
