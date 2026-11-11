@@ -339,3 +339,8 @@ export const FIVERR_REVIEWS_TRACK_TWO: FiverrReview[] = [
       "https://www.fiverr.com/webdreamscape/build-custom-php-applications-sql-databases-and-php-tasks",
   },
 ];
+
+export const ALL_FEATURED_FIVERR_REVIEWS: FiverrReview[] = [
+  ...FIVERR_REVIEWS_TRACK_ONE,
+  ...FIVERR_REVIEWS_TRACK_TWO,
+];

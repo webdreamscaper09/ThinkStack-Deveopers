@@ -37,11 +37,11 @@ export function DeveloperPortrait({
   showFiverrCta = true,
   className,
   imageSrc = "/images/dev.jpeg",
-  alt = "Founder & Full Stack Developer at ThinkStack Developers",
+  alt = "AR Rehman — Founder & Full Stack Developer at ThinkStack Developers",
   topBadgeText = "4.9★ Fiverr",
   showTopStar = true,
   bottomBadgeText = "Full Stack Developer",
-  eyebrowText = "Founder & Lead Engineer",
+  eyebrowText = "AR Rehman • Founder & Lead Engineer",
   fiverrUrl = "https://www.fiverr.com/webdreamscape",
   fiverrCtaLabel = "Fiverr Portfolio: @webdreamscape",
 }: DeveloperPortraitProps) {

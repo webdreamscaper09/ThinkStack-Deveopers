@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  /* Core Brand Palette — ThinkStack Developers (Light Theme) */
+  /* Core Brand Palette â€” ThinkStack Developers (Light Theme) */
   --bg-navy: #f4f7fd;
   --bg-deep-blue: #e8f1fe;
   --bg-surface: rgba(255, 255, 255, 0.78);
@@ -197,6 +197,17 @@ h6 {
 @media (prefers-reduced-motion: reduce) {
   .animate-marquee-ltr,
   .animate-marquee-ltr-slow {
+    animation: none;
+    transform: translate3d(0, 0, 0);
+  }
+}
+.animate-marquee-ltr-single {
+  animation: marquee-ltr 105s linear infinite;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee-ltr-single {
     animation: none;
     transform: translate3d(0, 0, 0);
   }

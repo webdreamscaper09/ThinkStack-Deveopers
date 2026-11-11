@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import { FOUNDER_TRUST_METRICS, type FounderTrustMetric } from "@/data/differentiators";
 import { DeveloperPortrait } from "@/components/ui/DeveloperPortrait";
+import { FiverrReviewsReel } from "@/components/ui/FiverrReviewsReel";
 import { CoreTeamGrid } from "@/components/ui/CoreTeamGrid";
 import { cn } from "@/lib/utils";
 
@@ -45,7 +46,7 @@ export function TrustBar() {
             <div>
               <div className="flex flex-wrap items-center gap-2">
                 <span className="font-heading text-xs font-bold tracking-[0.18em] uppercase text-brand-cyan">
-                  Founder&apos;s Verified Freelance Track Record
+                  AR Rehman — Founder&apos;s Verified Track Record
                 </span>
                 <span className="inline-flex items-center gap-1 rounded-full border border-brand-blue/30 bg-brand-blue/15 px-2.5 py-0.5 text-[10px] font-medium text-brand-white">
                   <ShieldCheck className="h-3 w-3 text-brand-cyan" />
@@ -53,7 +54,7 @@ export function TrustBar() {
                 </span>
               </div>
               <p className="mt-0.5 text-xs text-brand-slate">
-                Proven engineering credentials earned independently by our founder on Fiverr prior to establishing ThinkStack Developers.
+                Proven engineering credentials and verified buyer reviews earned by our founder AR Rehman on Fiverr prior to establishing ThinkStack Developers.
               </p>
             </div>
           </div>
@@ -167,6 +168,9 @@ export function TrustBar() {
           })}
           </div>
         </div>
+
+        {/* AR Rehman Single-Line Moving Fiverr Reviews Reel (Directly Below Founder Profile) */}
+        <FiverrReviewsReel className="mt-8" />
 
         {/* Core Engineering Team (Below Founder) */}
         <CoreTeamGrid />

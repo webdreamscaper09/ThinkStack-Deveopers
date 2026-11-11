@@ -31,6 +31,7 @@ import {
 import { TECH_CATEGORIES, TECH_STACK_DATA } from "@/data/techStack";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { DeveloperPortrait } from "@/components/ui/DeveloperPortrait";
+import { FiverrReviewsReel } from "@/components/ui/FiverrReviewsReel";
 import { CoreTeamGrid } from "@/components/ui/CoreTeamGrid";
 import { cn } from "@/lib/utils";
 
@@ -373,7 +374,7 @@ export function AboutPageContent() {
               <div className="lg:col-span-4 space-y-4">
                 <div className="inline-flex items-center gap-2 rounded-full border border-brand-cyan/35 bg-brand-cyan/10 px-3.5 py-1 text-xs font-semibold text-brand-cyan">
                   <ShieldCheck className="h-4 w-4" />
-                  <span>Full Stack Developer &amp; Founder</span>
+                  <span>AR Rehman • Full Stack Developer &amp; Founder</span>
                 </div>
 
                 <h2
@@ -437,6 +438,9 @@ export function AboutPageContent() {
               </div>
             </div>
           </div>
+
+          {/* AR Rehman Single-Line Moving Fiverr Reviews Reel (Below Founder Profile) */}
+          <FiverrReviewsReel className="mt-8" />
 
           {/* Core Engineering Team (Below Founder) */}
           <CoreTeamGrid />
