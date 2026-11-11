@@ -1,26 +1,176 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Core Brand Palette — ThinkStack Developers (Light Theme) */
+  --bg-navy: #f4f7fd;
+  --bg-deep-blue: #e8f1fe;
+  --bg-surface: rgba(255, 255, 255, 0.78);
+  --bg-surface-elevated: rgba(255, 255, 255, 0.92);
+
+  --color-primary: #2563eb;
+  --color-accent: #0284c7;
+  --color-white: #0f172a;
+
+  /* Text Hierarchy */
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+
+  /* Borders & Glassmorphism */
+  --border-subtle: rgba(15, 23, 42, 0.09);
+  --border-refined: rgba(37, 99, 235, 0.25);
+  --border-glow: rgba(2, 132, 199, 0.4);
+  --glass-blur: 16px;
+
+  /* Spacing & Layout Tokens */
+  --container-max: 1280px;
+  --container-padding-x: 1.5rem;
+  --section-py-mobile: 4.5rem;
+  --section-py-desktop: 7rem;
+
+  /* Mapped Semantic Variables */
+  --background: var(--bg-navy);
+  --foreground: var(--text-primary);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+  /* Brand tokens (light theme): navy = page canvas, white = ink/text colour */
+  --color-brand-navy: #f4f7fd;
+  --color-brand-deep: #e8f1fe;
+  --color-brand-blue: #2563eb;
+  --color-brand-cyan: #0284c7;
+  --color-brand-white: #0f172a;
+  --color-brand-slate: #475569;
+  --color-brand-muted: #64748b;
+
+  /* Typography Families */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Smooth Scrolling & Base Document Rules */
+html {
+  scroll-behavior: smooth;
+  color-scheme: light;
+  background-color: var(--bg-navy);
+  color: var(--text-primary);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-navy);
+  color: var(--text-primary);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  font-weight: 400;
+  line-height: 1.65;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Typography Hierarchy */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: var(--color-white);
+}
+
+/* Custom Selection Styling */
+::selection {
+  background-color: rgba(37, 99, 235, 0.2);
+  color: var(--color-white);
+}
+
+/* Reusable Layout & Container System */
+.container-shell {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--container-padding-x);
+  padding-right: var(--container-padding-x);
+}
+
+@media (min-width: 640px) {
+  .container-shell {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-shell {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
+
+.section-spacing {
+  padding-top: var(--section-py-mobile);
+  padding-bottom: var(--section-py-mobile);
+}
+
+@media (min-width: 1024px) {
+  .section-spacing {
+    padding-top: var(--section-py-desktop);
+    padding-bottom: var(--section-py-desktop);
+  }
+}
+
+/* Subtle Glassmorphism & Refined Border Utilities */
+.glass-panel {
+  background: var(--bg-surface);
+  backdrop-filter: blur(var(--glass-blur));
+  -webkit-backdrop-filter: blur(var(--glass-blur));
+  border: 1px solid var(--border-subtle);
+}
+
+.glass-panel-elevated {
+  background: var(--bg-surface-elevated);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--border-refined);
+  box-shadow: 0 20px 50px -15px rgba(30, 58, 138, 0.18),
+    0 0 30px -10px rgba(59, 130, 246, 0.12);
+}
+
+.border-refined {
+  border: 1px solid var(--border-subtle);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.border-refined:hover {
+  border-color: var(--border-refined);
+}
+
+/* Brand Text Gradient Utility */
+.text-gradient-brand {
+  background: linear-gradient(135deg, #1e40af 0%, #2563eb 45%, #0284c7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Global Background System Utilities */
+.bg-grid-pattern {
+  background-size: 48px 48px;
+  background-image: linear-gradient(
+      to right,
+      rgba(37, 99, 235, 0.06) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      rgba(37, 99, 235, 0.06) 1px,
+      transparent 1px
+    );
 }
