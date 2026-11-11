@@ -31,6 +31,7 @@ import {
 import { TECH_CATEGORIES, TECH_STACK_DATA } from "@/data/techStack";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { DeveloperPortrait } from "@/components/ui/DeveloperPortrait";
+import { CoreTeamGrid } from "@/components/ui/CoreTeamGrid";
 import { cn } from "@/lib/utils";
 
 const FOUNDER_ICON_MAP: Record<
@@ -388,7 +389,7 @@ export function AboutPageContent() {
                 </p>
 
                 <p className="text-sm sm:text-base leading-relaxed text-brand-slate">
-                  Having personally architected and delivered custom web applications, Electron desktop software, Flutter mobile apps, and automated quotation systems across 78 reviewed freelance engagements with a 4.9/5 rating, our founder ensures every client project receives senior-level architectural oversight.
+                  Having personally architected and delivered custom web applications, Electron desktop software, Flutter mobile apps, and automated quotation systems across 81 reviewed freelance engagements with a 4.9/5 rating (78 five-star reviews), our founder ensures every client project receives senior-level architectural oversight.
                 </p>
 
                 <div className="pt-3">
@@ -436,6 +437,9 @@ export function AboutPageContent() {
               </div>
             </div>
           </div>
+
+          {/* Core Engineering Team (Below Founder) */}
+          <CoreTeamGrid />
         </div>
       </section>
 

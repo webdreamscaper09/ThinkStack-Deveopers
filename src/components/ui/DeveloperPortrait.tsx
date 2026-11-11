@@ -7,17 +7,45 @@ import { Code2, ExternalLink, ShieldCheck, Sparkles, Star } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 interface DeveloperPortraitProps {
-  size?: "md" | "lg";
+  size?: "sm" | "md" | "lg";
   showFiverrCta?: boolean;
   className?: string;
+  imageSrc?: string;
+  alt?: string;
+  topBadgeText?: string | null;
+  showTopStar?: boolean;
+  bottomBadgeText?: string;
+  eyebrowText?: string;
+  fiverrUrl?: string;
+  fiverrCtaLabel?: string;
 }
+
+const SIZE_CLASSES: Record<"sm" | "md" | "lg", string> = {
+  sm: "h-36 w-36 sm:h-40 sm:w-40",
+  md: "h-44 w-44 sm:h-52 sm:w-52",
+  lg: "h-64 w-64 sm:h-72 sm:w-72",
+};
+
+const IMAGE_SIZES: Record<"sm" | "md" | "lg", string> = {
+  sm: "(max-width: 640px) 136px, 152px",
+  md: "(max-width: 640px) 168px, 196px",
+  lg: "(max-width: 640px) 240px, 276px",
+};
 
 export function DeveloperPortrait({
   size = "lg",
   showFiverrCta = true,
   className,
+  imageSrc = "/images/dev.jpeg",
+  alt = "Founder & Full Stack Developer at ThinkStack Developers",
+  topBadgeText = "4.9★ Fiverr",
+  showTopStar = true,
+  bottomBadgeText = "Full Stack Developer",
+  eyebrowText = "Founder & Lead Engineer",
+  fiverrUrl = "https://www.fiverr.com/webdreamscape",
+  fiverrCtaLabel = "Fiverr Portfolio: @webdreamscape",
 }: DeveloperPortraitProps) {
-  const isLg = size === "lg";
+  const isSm = size === "sm";
 
   return (
     <div className={cn("relative flex flex-col items-center", className)}>
@@ -25,7 +53,7 @@ export function DeveloperPortrait({
       <div
         className={cn(
           "relative flex items-center justify-center",
-          isLg ? "h-64 w-64 sm:h-72 sm:w-72" : "h-44 w-44 sm:h-52 sm:w-52"
+          SIZE_CLASSES[size]
         )}
       >
         {/* Soft Pulsing Ambient Halo */}
@@ -65,15 +93,15 @@ export function DeveloperPortrait({
         <motion.div
           whileHover={{ scale: 1.03 }}
           transition={{ type: "spring", stiffness: 260, damping: 20 }}
-          className="relative z-10 h-[calc(100%-12px)] w-[calc(100%-12px)] overflow-hidden rounded-full border-4 border-white bg-brand-deep shadow-[0_20px_50px_-12px_rgba(30,58,138,0.28)]"
+          className="relative z-10 h-[calc(100%-12px)] w-[calc(100%-12px)] overflow-hidden rounded-full border-4 border-white bg-gradient-to-b from-[#E8F1FE] to-white shadow-[0_20px_50px_-12px_rgba(30,58,138,0.28)]"
         >
           <Image
-            src="/images/dev.jpeg"
-            alt="Founder & Full Stack Developer at ThinkStack Developers"
+            src={imageSrc}
+            alt={alt}
             fill
-            sizes={isLg ? "(max-width: 640px) 240px, 276px" : "(max-width: 640px) 168px, 196px"}
+            sizes={IMAGE_SIZES[size]}
             className="object-cover object-top"
-            priority
+            priority={size === "lg"}
           />
 
           {/* Subtle Glass Sheen Sweep */}
@@ -91,24 +119,43 @@ export function DeveloperPortrait({
         </motion.div>
 
         {/* Floating Top-Right Verification Pill */}
-        <motion.div
-          animate={{ y: [0, -5, 0] }}
-          transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut" }}
-          className="absolute -right-2 top-2 z-20 flex items-center gap-1.5 rounded-full border border-brand-cyan/40 bg-white/95 px-3 py-1.5 text-[11px] font-bold text-brand-white shadow-lg backdrop-blur-md"
-        >
-          <Star className="h-3.5 w-3.5 fill-brand-cyan text-brand-cyan" />
-          <span>4.9★ Fiverr</span>
-        </motion.div>
+        {topBadgeText && (
+          <motion.div
+            animate={{ y: [0, -5, 0] }}
+            transition={{ duration: 3.5, repeat: Infinity, ease: "easeInOut" }}
+            className={cn(
+              "absolute -right-2 top-2 z-20 flex items-center gap-1.5 rounded-full border border-brand-cyan/40 bg-white/95 font-bold text-brand-white shadow-lg backdrop-blur-md",
+              isSm ? "px-2.5 py-1 text-[10px]" : "px-3 py-1.5 text-[11px]"
+            )}
+          >
+            {showTopStar ? (
+              <Star className="h-3.5 w-3.5 fill-brand-cyan text-brand-cyan" />
+            ) : (
+              <ShieldCheck className="h-3.5 w-3.5 text-brand-cyan" />
+            )}
+            <span>{topBadgeText}</span>
+          </motion.div>
+        )}
 
         {/* Floating Bottom-Left Role Badge */}
-        <motion.div
-          animate={{ y: [0, 5, 0] }}
-          transition={{ duration: 4, repeat: Infinity, ease: "easeInOut", delay: 0.6 }}
-          className="absolute -left-3 bottom-3 z-20 flex items-center gap-1.5 rounded-full border border-brand-blue/35 bg-gradient-to-r from-brand-blue to-brand-cyan px-3.5 py-1.5 text-[11px] font-semibold text-white shadow-lg"
-        >
-          <Code2 className="h-3.5 w-3.5" />
-          <span>Full Stack Developer</span>
-        </motion.div>
+        {bottomBadgeText && (
+          <motion.div
+            animate={{ y: [0, 5, 0] }}
+            transition={{
+              duration: 4,
+              repeat: Infinity,
+              ease: "easeInOut",
+              delay: 0.6,
+            }}
+            className={cn(
+              "absolute -left-3 bottom-2.5 z-20 flex items-center gap-1.5 rounded-full border border-brand-blue/35 bg-gradient-to-r from-brand-blue to-brand-cyan font-semibold text-white shadow-lg",
+              isSm ? "px-2.5 py-1 text-[10px]" : "px-3.5 py-1.5 text-[11px]"
+            )}
+          >
+            <Code2 className="h-3.5 w-3.5" />
+            <span>{bottomBadgeText}</span>
+          </motion.div>
+        )}
       </div>
 
       {/* Caption & Direct Fiverr Portfolio Link */}
@@ -116,16 +163,16 @@ export function DeveloperPortrait({
         <div className="mt-6 flex flex-col items-center text-center">
           <div className="inline-flex items-center gap-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-brand-cyan">
             <Sparkles className="h-3.5 w-3.5" />
-            <span>Founder &amp; Lead Engineer</span>
+            <span>{eyebrowText}</span>
           </div>
           <a
-            href="https://www.fiverr.com/webdreamscape"
+            href={fiverrUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="mt-2.5 inline-flex items-center gap-2 rounded-full border border-brand-blue/30 bg-white/90 px-4 py-2 text-xs font-semibold text-brand-white shadow-sm transition-all hover:border-brand-cyan hover:text-brand-blue hover:shadow-md"
           >
             <ShieldCheck className="h-4 w-4 text-brand-cyan" />
-            <span>Fiverr Portfolio: @webdreamscape</span>
+            <span>{fiverrCtaLabel}</span>
             <ExternalLink className="h-3.5 w-3.5 text-brand-slate" />
           </a>
         </div>

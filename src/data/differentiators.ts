@@ -42,9 +42,9 @@ export const FOUNDER_TRUST_METRICS: FounderTrustMetric[] = [
   },
   {
     id: "reviews",
-    value: "78 Reviews",
-    label: "78 Fiverr Reviews",
-    sublabel: "Documented client feedback from international buyers",
+    value: "81 Reviews",
+    label: "81 Fiverr Reviews",
+    sublabel: "78 five-star ratings from international software buyers",
     sourceBadge: "Verified Fiverr Profile",
     iconName: "message-square-check",
     accent: "cyan",

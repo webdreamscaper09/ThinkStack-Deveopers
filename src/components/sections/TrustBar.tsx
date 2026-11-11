@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import { FOUNDER_TRUST_METRICS, type FounderTrustMetric } from "@/data/differentiators";
 import { DeveloperPortrait } from "@/components/ui/DeveloperPortrait";
+import { CoreTeamGrid } from "@/components/ui/CoreTeamGrid";
 import { cn } from "@/lib/utils";
 
 const ICON_MAP: Record<FounderTrustMetric["iconName"], React.ElementType> = {
@@ -166,6 +167,9 @@ export function TrustBar() {
           })}
           </div>
         </div>
+
+        {/* Core Engineering Team (Below Founder) */}
+        <CoreTeamGrid />
       </div>
     </section>
   );
