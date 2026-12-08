@@ -60,9 +60,10 @@ const FOOTER_COMPANY = [
   { label: "About Us", href: "/about" },
   { label: "Services Overview", href: "/services" },
   { label: "Our Work", href: "/work" },
-  { label: "Technology Stack", href: "/#tech-stack" },
+  { label: "Core Principles", href: "/about" },
   { label: "Development Process", href: "/#process" },
   { label: "Verified Feedback", href: "/#testimonials" },
+  { label: "Certificate Verification", href: "/certificate-verification" },
   { label: "FAQ", href: "/#faq" },
   { label: "Contact Us", href: "/contact" },
 ];

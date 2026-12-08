@@ -72,13 +72,13 @@ export function FaqAccordion() {
                 Have a specific technical question?
               </h3>
               <p className="text-xs sm:text-sm text-brand-slate">
-                Use our interactive Project Enquiry Wizard below to share your requirements.
+                Get in touch with our team or schedule an architecture consultation.
               </p>
             </div>
           </div>
 
           <Link
-            href="#contact"
+            href="/contact"
             className="group inline-flex shrink-0 items-center gap-2 text-xs sm:text-sm font-semibold text-brand-cyan hover:text-brand-white transition-colors"
           >
             <span>Start Your Enquiry</span>

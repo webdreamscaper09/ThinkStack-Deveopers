@@ -25,8 +25,8 @@
   /* Spacing & Layout Tokens */
   --container-max: 1280px;
   --container-padding-x: 1rem;
-  --section-py-mobile: 4.5rem;
-  --section-py-desktop: 7rem;
+  --section-py-mobile: 2.75rem;
+  --section-py-desktop: 4.25rem;
 
   /* Mapped Semantic Variables */
   --background: var(--bg-navy);

@@ -176,7 +176,7 @@ export function ProcessTimeline() {
           </div>
 
           <Link
-            href="#contact"
+            href="/contact"
             className="group inline-flex shrink-0 items-center gap-2 rounded-full border border-brand-cyan/40 bg-gradient-to-r from-brand-blue to-brand-cyan px-5 py-2.5 text-xs sm:text-sm font-semibold text-white shadow-[0_0_25px_-5px_rgba(59,130,246,0.65)] transition-all hover:scale-[1.02]"
           >
             <span>Book Discovery Session</span>

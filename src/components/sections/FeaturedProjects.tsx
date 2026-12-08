@@ -344,7 +344,7 @@ function ProjectCard({ project, index, onInspect }: ProjectCardProps) {
               </button>
 
               <Link
-                href="#contact"
+                href="/contact"
                 className="inline-flex items-center gap-1.5 text-xs font-medium text-brand-slate hover:text-brand-white transition-colors"
               >
                 <span>Request Similar Architecture</span>
@@ -479,7 +479,7 @@ function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps) {
             Interested in building a similar system for your business?
           </span>
           <Link
-            href="#contact"
+            href="/contact"
             onClick={onClose}
             className="inline-flex items-center justify-center gap-2 rounded-full border border-brand-cyan/40 bg-gradient-to-r from-brand-blue to-brand-cyan px-6 py-2.5 text-xs sm:text-sm font-semibold text-white shadow-[0_0_25px_-5px_rgba(59,130,246,0.65)] hover:opacity-95"
           >

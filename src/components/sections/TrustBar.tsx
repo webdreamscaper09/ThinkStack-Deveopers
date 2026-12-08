@@ -27,6 +27,7 @@ const ICON_MAP: Record<FounderTrustMetric["iconName"], React.ElementType> = {
 export function TrustBar() {
   return (
     <section
+      id="testimonials"
       aria-label="Founder Track Record and Verified Credentials"
       className="relative z-10 py-8 sm:py-12 border-y border-brand-white/[0.07] bg-gradient-to-r from-[#FFFFFF]/90 via-[#E8F1FE]/90 to-[#FFFFFF]/90 backdrop-blur-xl"
     >

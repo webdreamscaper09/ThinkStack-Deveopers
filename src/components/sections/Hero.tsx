@@ -149,7 +149,7 @@ export function Hero() {
               className="mt-9 flex w-full flex-col gap-4 sm:w-auto sm:flex-row sm:items-center"
             >
               <Link
-                href="#contact"
+                href="/contact"
                 className="group relative inline-flex items-center justify-center gap-2.5 rounded-full border border-brand-cyan/40 bg-gradient-to-r from-brand-blue via-brand-blue to-brand-cyan px-7 py-4 text-sm sm:text-base font-semibold text-white shadow-[0_0_30px_-5px_rgba(59,130,246,0.7)] transition-all duration-300 hover:shadow-[0_0_40px_-4px_rgba(56,189,248,0.9)] hover:scale-[1.02] active:scale-[0.99] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-cyan focus-visible:ring-offset-2 focus-visible:ring-offset-brand-navy"
               >
                 <span>Start Your Project</span>
